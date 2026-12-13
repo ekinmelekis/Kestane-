@@ -18,7 +18,7 @@ CREATE TABLE Books (
     Title NVARCHAR(150) NOT NULL,
     ISBN NVARCHAR(20) UNIQUE,
     PublicationYear INT,
-    PageCount INT,s
+    PageCount INT,
     PublisherID INT,
     CategoryID INT
 );
